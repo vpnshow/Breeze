@@ -1,6 +1,6 @@
 <a id="breeze-vpn-review"></a>
 
-# 微风网络(Breeze)VPN官网注册地址｜套餐价格｜测速与解锁
+# 微风网络机场（Breeze）VPN评测：官网入口、IPLC 套餐与续费优惠
 
 ![微风网络(Breeze)](https://i.eoht.net/airport/breeze_logo.webp)
 
@@ -36,7 +36,7 @@
 
 - **线路与速度**：套餐标注全 IPLC 专线、不限速，服务介绍主打晚高峰低延迟与 4K / 8K 影音体验。
 - **流媒体与 AI**：服务资料列有 **Netflix、Disney+、ChatGPT、Claude** 支持；商家介绍称全节点提供 ChatGPT 与 Claude 的住宅 IP 解锁能力，具体表现可参考下方解锁图并结合实际节点确认。
-- **协议与订阅**：支持通用订阅，服务资料列有 **Shadowsocks、VMess、Trojan**，可导入兼容的第三方客户端。
+- **协议与订阅**：服务资料列有 **Shadowsocks、VMess、Trojan**。拿到通用订阅地址后，可[按设备查看客户端安装与导入教程](https://eoht.net/serve/antiwall/summary)。
 - **系统与设备**：支持 **Windows、macOS、iOS、Android**，套餐标注不限制设备同时接入。
 - **售后支持**：服务资料列有 **24/7 在线客服、Telegram 群组与工单系统**。
 
@@ -48,9 +48,9 @@
 > **全场七折优惠与套餐价格说明**
 >
 > - **全场 7 折优惠码**：`weifeng90`
-> - **适用条件**：新老用户均可用，所有套餐参与，支持新购、续费及升级；结算时输入优惠码生效。
+> - **适用条件**：新老用户新购、续费及升级均可使用，所有套餐参与。清风年付标价 ¥137，输入 `weifeng90` 再打 7 折，实付 ¥95.90。
 > - 下表为套餐标价，月付、季付、半年付与年付均为对应付款周期的总额；周期套餐的流量为每月额度。
-> - 清风年付折合约 ¥11.42/月，但购买时需一次支付 ¥137，不能按折算价单月购买。
+> - 清风的年付标价 ¥137 折合约 ¥11.42/月，购买时一次付清全年费用。
 > - “—”表示提供的套餐截图未展示该付款周期。不限时套餐单独列出，流量为一次性总额度。
 >
 
@@ -121,7 +121,7 @@
 
 ### 支持哪些客户端？
 
-微风网络支持通用订阅，服务资料列有 Shadowsocks、VMess 与 Trojan 协议，可选择支持对应协议的 Windows、macOS、iOS、Android 客户端。安装与导入可参考[客户端教程汇总](https://eoht.net/serve/antiwall/summary)，具体订阅格式以服务方提供的配置为准。
+微风网络支持通用订阅，服务资料列有 Shadowsocks、VMess 与 Trojan 协议，可选择支持对应协议的 Windows、macOS、iOS、Android 客户端。具体订阅格式以服务方提供的配置为准。
 
 线路选择可参考[IPLC 与 IEPL 专线说明](https://eoht.net/serve/routes/dedicated-line)，继续比较套餐可返回[机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)。
 
