@@ -12,8 +12,8 @@
 > <a href="https://eoht.net/serve/airport/breeze" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐价格](https://eoht.net/serve/airport/breeze#breeze-vpn-plans) · [查看测速与解锁图](https://eoht.net/serve/airport/breeze#breeze-speed-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：乘风 ¥27/月、200GB/月；清风年付 ¥137/年、100GB/月，需一次支付全年费用。
-> - **服务方式**：三网优化入口、IPLC 专线与通用订阅，套餐标注不限速、不限设备；另有 270GB、570GB 一次性不限时总流量包，用完为止。
 > - **全场优惠**：`weifeng90` 享 7 折，**新老用户均可用，支持所有套餐的新购、续费及升级**。
+> - **服务方式**：三网优化入口、IPLC 专线与通用订阅，套餐标注不限速、不限设备；另有 270GB、570GB 一次性不限时总流量包，用完为止。
 >
 
 微风网络（Breeze）提供**三网优化入口与 IPLC 专线**，支持**通用订阅**。月付套餐从 **¥27、200GB/月**起；清风年付为 **¥137/年、100GB/月**，折合约 **¥11.42/月**。另有 **270GB 与 570GB 不限时流量包**，适合按需使用；服务介绍主打晚高峰低延迟、4K / 8K 影音体验及流媒体与 AI 工具解锁。
